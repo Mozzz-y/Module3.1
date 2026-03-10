@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import MainHeader from '@/components/layout/main-header';
 import SiteFooter from '@/components/layout/site-footer';
+import DesktopHeader from "@/components/layout/header-desktop";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,7 +29,7 @@ export default function RootLayout({
     <html lang="ru">
       <body>
         <main className="min-h-screen">
-          <MainHeader />
+          <DesktopHeader />
           {children}
           <SiteFooter />
         </main>
